@@ -31,5 +31,5 @@ variable "private_subnet_cidr" {
 variable "admin_ip_range" {
   type        = list(string)
   description = "Liste des ip admin"
-  default     = ["72.60.187.214/32"]
+  default     = ["51.38.69.252/32"]
 }
